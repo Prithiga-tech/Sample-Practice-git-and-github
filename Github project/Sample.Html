@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animal World</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#b2fefa,#0ed2f7);
+    margin:0;
+    text-align:center;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+h1{
+    color:#004d40;
+}
+
+button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background:#2e7d32;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+.card{
+    margin-top:20px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+img{
+    width:300px;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>🐾 Animal World 🐾</h1>
+
+<p>Click an animal to know about it!</p>
+
+<button onclick="showAnimal('lion')">🦁 Lion</button>
+
+<button onclick="showAnimal('elephant')">🐘 Elephant</button>
+
+<button onclick="showAnimal('tiger')">🐯 Tiger</button>
+
+<div class="card">
+
+<img id="animalImage" src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500" alt="Animal">
+
+<h2 id="animalName">Welcome</h2>
+
+<p id="animalInfo">
+Select an animal to see its image and interesting facts.
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function showAnimal(animal){
+
+let image=document.getElementById("animalImage");
+let name=document.getElementById("animalName");
+let info=document.getElementById("animalInfo");
+
+if(animal=="lion"){
+image.src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500";
+name.innerHTML="Lion";
+info.innerHTML="The Lion is known as the King of the Jungle. Lions live in groups called prides.";
+}
+
+else if(animal=="elephant"){
+image.src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=500";
+name.innerHTML="Elephant";
+info.innerHTML="Elephants are the largest land animals. They use their trunks to eat, drink, and communicate.";
+}
+
+else if(animal=="tiger"){
+image.src="https://i2.wp.com/passnownow.com/wp-content/uploads/2015/05/tiger1.jpg?fit=1680%2C1050&ssl=1";
+name.innerHTML="Tiger";
+info.innerHTML="Tigers are powerful wild cats with beautiful orange coats and black stripes.";
+}
+
+}
+
+</script>
+
+</body>
+</html>
